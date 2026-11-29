@@ -38,7 +38,7 @@ const userMessageTimes = {}; // Store timestamps of user messages
 const userIgnoreTimes = {}; // Store times when a user is ignored
 
 client.once(Events.ClientReady, () => {
-    console.log("Console Aware Discord Translation Bot is ready.");
+    console.log("Console Discord Translation Bot is ready.");
 });
 
 client.on(Events.GuildCreate, async (guild) => {

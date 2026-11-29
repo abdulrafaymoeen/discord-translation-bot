@@ -1,4 +1,4 @@
-# <sub>Console</sub> Aware Discord Translation Bot
+# <sub>Console</sub> Discord Translation Bot
 
 A Discord bot that detects the language of messages in configured channels and replies in English with a language flag. It skips English messages, emoji-only messages, common laughter, and messages from other bots.
 

@@ -1,5 +1,5 @@
 {
-  "name": "console-aware-discord-translation-bot",
+  "name": "console-discord-translation-bot",
   "version": "1.0.1",
   "private": true,
   "description": "A legacy Discord bot that translates messages into English in configured channels.",
