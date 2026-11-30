@@ -1,5 +1,7 @@
 # <sub>Console</sub> Discord Translation Bot
 
+**Project date** · January 2025
+
 A Discord bot that detects the language of messages in configured channels and replies in English with a language flag. It skips English messages, emoji-only messages, common laughter, and messages from other bots.
 
 **Legacy prototype** by AbdulRafay Moeen. This is the earliest project in his AI-assisted development portfolio.
@@ -11,6 +13,10 @@ A Discord bot that detects the language of messages in configured channels and r
 3. Enable [Google Cloud Translation Basic](https://docs.cloud.google.com/translate/docs/authentication#api-keys) and create an API key restricted to Cloud Translation. Usage is billed to the operator's Google Cloud project. [Cloud Translation pricing](https://cloud.google.com/products/translate/pricing)
 4. Copy `.env.example` to `.env`. Set `BOT_TOKEN` and `GOOGLE_API_KEY`. Set `ALLOWED_GUILD_IDS` and `ALLOWED_CHANNEL_IDS` to comma-separated Discord server and channel IDs. Both lists are required.
 5. Run `npm start`.
+
+## Use in Discord
+
+Send a message in a language other than English to an allowed channel. The bot replies in that channel with the English translation and a flag for the detected language. Discord is the interface for this project.
 
 ## Message handling
 
